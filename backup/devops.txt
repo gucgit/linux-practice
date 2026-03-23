@@ -1,0 +1,7 @@
+nginx is running on server1
+apache is stopped on server2
+mysql is running on server3
+jenkins  is stopped on server4
+tomcat is running on server5
+docker is running on server6
+kubernetes is stopped on  server7

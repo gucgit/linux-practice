@@ -1,0 +1,7 @@
+server1 is running on ip 192.168.1.10
+server200 is stopped on ip 192.168.1.20
+server1 failed to connect to database
+nginx is running on server1 and server2
+server3 is down server3 needs restart
+deployment failed on server2 check logs
+server1 server1 backup completed server1

@@ -1,0 +1,6 @@
+server1 running 192.168.1.10 active 80 nginx
+server2 stopped 192.168.1.20 inactive 443 apache
+server3 running 192.168.1.30 active 22 ssh
+deployment successful on server1
+nginx config updated on server2
+backup completed for server3
